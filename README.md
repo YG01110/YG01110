@@ -1,4 +1,4 @@
-### Hi there, I'm Yash! 👋
+### Hi there, I'm Yash! 
 
 I am a Computer Science student and Competitive Programmer focused on **Systems Engineering** and **High-Performance Computing**.
 
