@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there, I'm Yash! 👋
 
-<!--
-**YG01110/YG01110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science student and Competitive Programmer focused on **Systems Engineering** and **High-Performance Computing**.
 
-Here are some ideas to get you started:
+Currently exploring the intersection of **C++** and **Julia** to improve High-Energy Physics (HEP) simulations on ARM64 architectures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔭 Current Focus
+* **Geant4.jl:** Investigating visualization driver failures on Apple Silicon (M4) artifacts.
+* **Interoperability:** Building manual `CxxWrap` bindings to bridge C++ physics kernels with Julia.
+* **Systems:** Optimizing build pipelines using CMake and LLVM.
+
+### 🛠 Technical Stack
+* **Languages:** C++ (STL, Template Metaprogramming), Julia, Python.
+* **Core:** Graph Theory, Dynamic Programming, Memory Management.
+* **Tools:** CMake, LLVM/Clang, Git.
+
+---
+*“Building the bridge between legacy systems and modern scripting.”*
