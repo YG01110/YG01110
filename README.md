@@ -1,12 +1,12 @@
-# Hey, I'm Yash Gupta 👋
+# Yash Gupta
 
-**Building AI infrastructure, agent memory systems, and developer tooling.**
+**AI Infrastructure, Agent Memory Systems, and Developer Tooling**
 
-I focus on turning fragmented LLM workflows into reliable, verifiable systems—covering cross-session agent memory, context orchestration, graph-backed decision ledgers, and sandboxed execution.
+I build systems that turn fragmented LLM workflows into reliable, verifiable software—focusing on cross-session agent memory, context orchestration, graph-backed decision ledgers, and sandboxed execution.
 
 ---
 
-### 🚀 Featured AI & Infrastructure Projects
+### Selected Projects
 
 | Project | Description | Stack |
 | --- | --- | --- |
@@ -14,11 +14,11 @@ I focus on turning fragmented LLM workflows into reliable, verifiable systems—
 | [**context-mesh**](https://github.com/YG01110/context-mesh) | Open-source context orchestration engine with routing, ranking, de-duplication, token budgeting, and Qdrant RAG. | TypeScript, Next.js, Qdrant |
 | [**graph-ledger**](https://github.com/YG01110/graph-ledger) | Lightweight Rust HTTP API for storing and querying AI agent decisions as a graph. | Rust, Cypher, SlateDB |
 | [**snipbox-run**](https://github.com/YG01110/snipbox-run) | Instant code snippet sharing and AI-assisted generation with isolated Docker sandbox execution. | TypeScript, Next.js, Docker |
-| [**shipyard-host**](https://github.com/YG01110/shipyard-host) | Paste a GitHub URL and deploy a live static site on its own subdomain. | Turborepo, Next.js, Redis, R2 |
+| [**shipyard-host**](https://github.com/YG01110/shipyard-host) | Automated static site deployment from a GitHub URL onto an isolated subdomain. | Turborepo, Next.js, Redis, R2 |
 
 ---
 
-### 🛠️ Core Focus
+### Areas of Focus
 - **Agent Memory & Context**: Long-horizon state, revision tracking, citations, and token-budgeted retrieval
 - **AI Developer Tooling**: Sandboxed code execution, MCP servers, and SDKs
-- **Systems & Infra**: TypeScript, Rust, Next.js, Docker, Redis, Qdrant
+- **Systems & Infrastructure**: TypeScript, Rust, Next.js, Docker, Redis, Qdrant
